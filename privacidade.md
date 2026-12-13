@@ -14,7 +14,7 @@ Com a autorização do dono, a ferramenta lê, pelas APIs oficiais do YouTube, o
 
 ## Uso e armazenamento
 
-Os dados são usados só para gerar relatórios para o próprio dono. Ficam guardados apenas no computador dele; as credenciais ficam no Keychain do macOS. Nada é vendido, compartilhado com terceiros ou usado para publicidade.
+Os dados são usados só para gerar relatórios para o próprio dono. Os dados brutos ficam guardados apenas no computador dele, e as credenciais ficam no Keychain do macOS. Para escrever a análise diária, um resumo dos números é processado pelo assistente Claude da conta do próprio dono, e o relatório fica numa página privada, visível só para ele. Nada é vendido, compartilhado com terceiros ou usado para publicidade.
 
 ## Alterações nos canais
 
